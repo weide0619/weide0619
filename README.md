@@ -2,6 +2,8 @@
 
 I build tools for the moments when normal workflows break. Two people claim one tool, a portal loses a receipt, or a supplier changes a part number. These projects make the failure reproducible and the recovery visible.
 
+**[Open the interactive portfolio](https://weide0619.github.io/)** — eight projects with real screenshots, benchmarks and test evidence.
+
 ## Featured Projects
 
 ### [AssetQR](https://github.com/weide0619/assetqr/blob/main/README.md) · Equipment custody
