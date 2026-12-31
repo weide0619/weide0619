@@ -8,15 +8,15 @@ I build tools for the moments when normal workflows break. Two people claim one 
 
 ### [FlowEngine](https://github.com/weide0619/flowengine/blob/main/README.md) · Durable workflow execution
 
-Pause a worker after it computes a shortage. A second worker takes over on attempt two and the original write is rejected as stale. A Go DAG runner coordinated through PostgreSQL leases; 2,700 receipts and 13,500 node attempts matched the serial reference.
+Pause a worker after it computes a shortage. A second worker takes over on attempt two and the original write is rejected as stale. A Go DAG runner coordinated through PostgreSQL leases; 2,700 receipts and 13,500 node attempts matched the serial reference, and 1/2/4 real worker processes were measured separately.
 
-[See the run inspector](https://github.com/weide0619/flowengine/blob/main/docs/desktop.png) · [Read the benchmark](https://github.com/weide0619/flowengine/blob/main/docs/benchmark.json)
+[Watch the recovery](https://github.com/weide0619/flowengine/blob/main/docs/demo.gif) · [Read the benchmark](https://github.com/weide0619/flowengine/blob/main/docs/benchmark.json)
 
 ### [AutoForge](https://github.com/weide0619/autoforge/blob/main/README.md) · Procurement investigation with local models
 
-A local Qwen 2.5 3B drafts a follow-up request from BOMGuard quotes. The agent checks each claim against source rows, blocks a wrong supplier quantity and binds approval to the draft digest. Tool-assisted mode passed 30/30 in three rounds; the rules baseline also passed 30/30, so no accuracy gain is claimed.
+A local Qwen 2.5 3B drafts a follow-up request from BOMGuard quotes. The agent checks each claim against source rows, blocks a wrong supplier quantity and binds approval to the draft digest. On an independently written 39-question set, tool-assisted and rules pipelines both passed 39/39 after a planner fix, so no accuracy gain is claimed.
 
-[See the approval desk](https://github.com/weide0619/autoforge/blob/main/docs/desktop.png) · [Read the evaluation](https://github.com/weide0619/autoforge/blob/main/docs/typed-results.json)
+[Watch the review](https://github.com/weide0619/autoforge/blob/main/docs/demo.gif) · [Read the evaluation](https://github.com/weide0619/autoforge/blob/main/docs/independent-eval.md)
 
 ### [AssetQR](https://github.com/weide0619/assetqr/blob/main/README.md) · Equipment custody
 
