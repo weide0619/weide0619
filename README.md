@@ -1,10 +1,22 @@
 # Full-Stack Developer specializing in Business Automation, Industrial Data Processing and Internal Tools
 
-I build tools for the moments when normal workflows break. Two people claim one tool, a portal loses a receipt, or a supplier changes a part number. These projects make the failure reproducible and the recovery visible.
+I build tools for the moments when normal workflows break. Two people claim one tool, a portal loses a receipt, a worker dies mid-task, or a supplier changes a part number. These projects make the failure reproducible and the recovery visible.
 
-**[Open the interactive portfolio](https://weide0619.github.io/)** — eight projects with real screenshots, benchmarks and test evidence.
+**[Open the interactive portfolio](https://weide0619.github.io/)** — ten projects with real screenshots, benchmarks and test evidence.
 
 ## Featured Projects
+
+### [FlowEngine](https://github.com/weide0619/flowengine/blob/main/README.md) · Durable workflow execution
+
+Pause a worker after it computes a shortage. A second worker takes over on attempt two and the original write is rejected as stale. A Go DAG runner coordinated through PostgreSQL leases; 2,700 receipts and 13,500 node attempts matched the serial reference.
+
+[See the run inspector](https://github.com/weide0619/flowengine/blob/main/docs/desktop.png) · [Read the benchmark](https://github.com/weide0619/flowengine/blob/main/docs/benchmark.json)
+
+### [AutoForge](https://github.com/weide0619/autoforge/blob/main/README.md) · Procurement investigation with local models
+
+A local Qwen 2.5 3B drafts a follow-up request from BOMGuard quotes. The agent checks each claim against source rows, blocks a wrong supplier quantity and binds approval to the draft digest. Tool-assisted mode passed 30/30 in three rounds; the rules baseline also passed 30/30, so no accuracy gain is claimed.
+
+[See the approval desk](https://github.com/weide0619/autoforge/blob/main/docs/desktop.png) · [Read the evaluation](https://github.com/weide0619/autoforge/blob/main/docs/typed-results.json)
 
 ### [AssetQR](https://github.com/weide0619/assetqr/blob/main/README.md) · Equipment custody
 
@@ -43,7 +55,7 @@ Search English, Chinese and Malay files and land on a page, cell or OCR region. 
 
 | Role | Recommended walkthrough |
 |---|---|
-| Full-stack / internal systems | [AssetQR](https://github.com/weide0619/assetqr/blob/main/README.md) → [DocFind](https://github.com/weide0619/docfind/blob/main/README.md) → [SiteSnap](https://github.com/weide0619/sitesnap/blob/main/README.md) |
-| AI automation / RPA | [ClickFlow](https://github.com/weide0619/clickflow/blob/main/README.md) → [DocFind](https://github.com/weide0619/docfind/blob/main/README.md) → [ImportReady](https://github.com/weide0619/importready/blob/main/README.md) |
-| QA / SDET | [SitePulse](https://github.com/weide0619/sitepulse/blob/main/README.md) → [ClickFlow](https://github.com/weide0619/clickflow/blob/main/README.md) → [RevGuard](https://github.com/weide0619/revguard/blob/main/README.md) |
-| Manufacturing / ERP | [BOMGuard](https://github.com/weide0619/bomguard/blob/main/README.md) → [ImportReady](https://github.com/weide0619/importready/blob/main/README.md) → [RevGuard](https://github.com/weide0619/revguard/blob/main/README.md) → [AssetQR](https://github.com/weide0619/assetqr/blob/main/README.md) |
+| Full-stack / internal systems | [FlowEngine](https://github.com/weide0619/flowengine/blob/main/README.md) → [AssetQR](https://github.com/weide0619/assetqr/blob/main/README.md) → [DocFind](https://github.com/weide0619/docfind/blob/main/README.md) → [SiteSnap](https://github.com/weide0619/sitesnap/blob/main/README.md) |
+| AI automation / RPA | [AutoForge](https://github.com/weide0619/autoforge/blob/main/README.md) → [ClickFlow](https://github.com/weide0619/clickflow/blob/main/README.md) → [DocFind](https://github.com/weide0619/docfind/blob/main/README.md) → [ImportReady](https://github.com/weide0619/importready/blob/main/README.md) |
+| QA / SDET | [SitePulse](https://github.com/weide0619/sitepulse/blob/main/README.md) → [ClickFlow](https://github.com/weide0619/clickflow/blob/main/README.md) → [RevGuard](https://github.com/weide0619/revguard/blob/main/README.md) → [FlowEngine](https://github.com/weide0619/flowengine/blob/main/README.md) |
+| Manufacturing / ERP | [BOMGuard](https://github.com/weide0619/bomguard/blob/main/README.md) → [AutoForge](https://github.com/weide0619/autoforge/blob/main/README.md) → [ImportReady](https://github.com/weide0619/importready/blob/main/README.md) → [RevGuard](https://github.com/weide0619/revguard/blob/main/README.md) → [AssetQR](https://github.com/weide0619/assetqr/blob/main/README.md) |
