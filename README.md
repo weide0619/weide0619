@@ -32,9 +32,9 @@ The portal commits row 18 and drops the response. The recovery run looks up its 
 
 ### [BOMGuard](https://github.com/weide0619/bomguard/blob/main/README.md) · Supplier quote review
 
-Review a substitution and its stock impact independently. On line 004, quotes for 60 and 40 pieces both fail the 100-piece requirement. The reviewer can trace each decision to a quote, source row and BOM revision.
+Review a substitution and its stock impact independently. On line 004, quotes for 60 and 40 pieces both fail the 100-piece requirement. The reviewer can trace each decision to a quote, source row and BOM revision. P4 adds read-only PDF/email intake: every field shows its page or email-line evidence, missing quantities stay empty, conflicts require explicit human acknowledgement, and confirmation reuses the same audit rules (19 synthetic samples, 79 backend tests, 0 false accepts).
 
-[Watch the review](https://github.com/weide0619/bomguard/blob/main/docs/demo.gif) · [Explore the rules](https://github.com/weide0619/bomguard/blob/main/docs/engineering-decisions.md)
+[Watch the review](https://github.com/weide0619/bomguard/blob/main/docs/demo.gif) · [Intake evidence and limits](https://github.com/weide0619/bomguard/blob/main/docs/intake.md) · [Explore the rules](https://github.com/weide0619/bomguard/blob/main/docs/engineering-decisions.md)
 
 ### [DocFind](https://github.com/weide0619/docfind/blob/main/README.md) · Multilingual offline retrieval
 
